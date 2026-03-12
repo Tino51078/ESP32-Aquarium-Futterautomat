@@ -1,0 +1,11 @@
+Kategorie,Bauteil,Menge,Beispiel / Hinweis,Link
+Controller,ESP32 Dev Module,1,ESP32 DevKit / Dev Module,https://www.az-delivery.de/products/esp32-developmentboard
+Antrieb,NEMA17 Schrittmotor,1,Standard 1.8°,https://www.omc-stepperonline.com/de/nema-17-schrittmotor
+Antrieb,Stepper Driver,1,A4988 oder DRV8825,https://www.pololu.com/product/1182
+Stromversorgung,12V Netzteil,1,Ausreichend für Motor + Elektronik,https://www.amazon.de/dp/B07D6R3L4K
+Stromversorgung,DC Hohlbuchse,1,Passend zum Netzteil,https://www.reichelt.de/de/de/dc-einbaubuchse-5-5-2-1-mm-eb2-1-p4538.html
+Stromversorgung,Step-Down Converter,1,12V auf 5V / 3.3V je nach Aufbau,https://www.az-delivery.de/products/lm2596s-step-down-modul
+Bedienung,Taster,1,Für lokale Steuerung,https://www.reichelt.de/de/de/taster-1x-ein-schliesser-250v-1a-6x6mm-taster-9314-p10588.html
+Sensorik,Endschalter,1,Für Nullpunktbestimmung,https://www.reichelt.de/de/de/endlagenschalter-kw11-3z-3a-250v-kw11-3z-p20376.html
+Verdrahtung,Kabel / Dupont Leitungen,nach Bedarf,Je nach Aufbau ausreichend dimensionieren,https://www.az-delivery.de/products/40-dupont-kabel
+Mechanik,M3 Schrauben / Muttern / Abstandshalter,nach Bedarf,Für Gehäuse und Montage,https://www.amazon.de/dp/B08F7F6F5J
